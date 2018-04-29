@@ -22,4 +22,5 @@ It is also possible to get into the containers ala chroot with `ds shell`, which
 - continue study plinth code
   - Plinth uses Django, but during installation it also configures other packages like Apache2, LDAP, etc.
   - Naively `apt-get install plinth` within Dockerfile doesn't work, as plinth configures many services and systemd related packages.
-- start containerizing plinth with docker-scripts
+  - I found that I cannot run `service apache2 restart` once plinth is installed. Need to study plinth code more on this why this happens.
+- start properly containerizing plinth with docker-scripts
