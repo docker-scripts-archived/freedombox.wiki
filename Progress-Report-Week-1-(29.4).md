@@ -13,6 +13,6 @@
 
 ## Next Week 
 - continue study plinth code
-  - Plinth uses Django, but during installation it depends on other packages like Apache2, LDAP, etc.
+  - Plinth uses Django, but during installation it also configures other packages like Apache2, LDAP, etc.
   - Naively `apt-get install plinth` within Dockerfile doesn't work, as plinth configures many services and systemd related packages.
 - start containerizing plinth with docker-scripts
