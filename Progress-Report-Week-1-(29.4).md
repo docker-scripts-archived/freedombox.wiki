@@ -4,10 +4,14 @@
 - tested Redis container with Drupal and Drupal Redis Module
   - https://github.com/RadZaeem/myproject/
 - Installed latest plinth (https://salsa.debian.org/freedombox-team/plinth) inside Debian VM in Virtualbox
+- Tried install plinth in a docker container
 
 ## Unsolved Problems
 - bind9 path fix (PR in progress)
+- plinth container
 
 ## Next Week 
-- study plinth code
+- continue study plinth code
+  - Plinth uses Django, but during installation it depends on other packages like Apache2, LDAP, etc.
+  - Naively `apt-get install plinth` within Dockerfile doesn't work, as plinth configures many services and systemd related packages.
 - start containerizing plinth with docker-scripts
