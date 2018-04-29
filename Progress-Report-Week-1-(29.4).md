@@ -2,14 +2,14 @@
 - studied docker-scripts
 - studied and tested all docker-scripts containers shown in [https://github.com/docker-scripts/freedombox/issues/1](https://github.com/docker-scripts/freedombox/issues/1)
 - Created Redis container for docker-scripts (https://github.com/docker-scripts/redis)
-- tested Redis container with Drupal and Drupal Redis Module
+- Tested Redis container with Drupal and Drupal Redis Module
   - https://github.com/RadZaeem/myproject/
 - Installed latest plinth (https://salsa.debian.org/freedombox-team/plinth) inside Debian VM in Virtualbox
 - Tried install plinth in a docker container
 
 ## Unsolved Problems
 - bind9 path fix (PR in progress)
-- plinth container
+- plinth containerization
 
 ## Next Week 
 - continue study plinth code
