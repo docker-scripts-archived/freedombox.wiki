@@ -2,7 +2,7 @@
 - Studied docker-scripts
 
 docker-scripts `ds` is a wrapper for Docker, which it organizes pre-built config scripts inside `/opt/docker-scripts` and store containers settings and mountable folders in `/var/ds/`.
-`ds` ease running shell scripts inside container with `ds inject`, which runs `docker exec` commands in containers.
+`ds` eases running shell scripts inside container with `ds inject`, which runs `docker exec` commands in containers.
 It is also possible to get into the containers ala chroot with `ds shell`, which runs bash shell inside the container.
 
 `ds` is used with `wsproxy`, which enables multiple containers having (virtual) hostnames inside one machine.
