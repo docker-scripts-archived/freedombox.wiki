@@ -1,6 +1,6 @@
 ## This Week
 - studied docker-scripts
-- studied and tested all docker-scripts containers shown in `[https://github.com/docker-scripts/freedombox/issues/1](https://github.com/docker-scripts/freedombox/issues/1)`
+- studied and tested all docker-scripts containers shown in [https://github.com/docker-scripts/freedombox/issues/1](https://github.com/docker-scripts/freedombox/issues/1)
 - Created Redis container for docker-scripts (https://github.com/docker-scripts/redis)
 - tested Redis container with Drupal and Drupal Redis Module
   - https://github.com/RadZaeem/myproject/
