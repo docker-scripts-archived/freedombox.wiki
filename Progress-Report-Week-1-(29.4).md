@@ -1,6 +1,10 @@
 ## This Week
-- studied docker-scripts
-- studied and tested all docker-scripts containers shown in [https://github.com/docker-scripts/freedombox/issues/1](https://github.com/docker-scripts/freedombox/issues/1)
+- Studied docker-scripts
+docker-scripts `ds` is a wrapper for Docker, which it organizes containers inside folders in `/var/ds/`
+`ds` ease running shell scripts inside container with `ds inject`, which runs `docker exec` commands in containers.
+It is also possible to get into the containers ala chroot with `ds shell`, which runs bash shell inside the container
+
+- Studied and tested all docker-scripts containers shown in [https://github.com/docker-scripts/freedombox/issues/1](https://github.com/docker-scripts/freedombox/issues/1)
 - Created Redis container for docker-scripts (https://github.com/docker-scripts/redis)
 - Tested Redis container with Drupal and Drupal Redis Module
   - https://github.com/RadZaeem/myproject/
