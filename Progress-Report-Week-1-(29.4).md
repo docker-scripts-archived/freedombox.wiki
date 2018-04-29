@@ -1,4 +1,5 @@
 ## This Week
+- studied docker-scripts
 - studied and tested all docker-scripts.
 - tested Redis container with Drupal and Drupal Redis Module
   - https://github.com/RadZaeem/myproject/
@@ -9,4 +10,4 @@
 
 ## Next Week 
 - study plinth code
-- start containerizing plinth
+- start containerizing plinth with docker-scripts
